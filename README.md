@@ -33,8 +33,8 @@ I am an Automation Engineer (DevOps) from Italy :it:.
 
 
 <!-- BLOG-POST-LIST:START -->
+- **[Fan control on Clevo laptops with TUXEDO Control Center](https://dev.to/benji377/fan-control-on-clevo-laptops-with-tuxedo-control-center-if5)** <br> <sub> 📅 Dec 11, 2026 | ⏱️ 9 min read</sub>
 - **[Automating Bug Reports with Tally and Make](https://dev.to/benji377/automating-bug-reports-with-tally-and-make-510o)** <br> <sub> 📅 Sep 22, 2026 | ⏱️ 4 min read</sub>
 - **[How to Publish Your Flutter App on F-Droid](https://dev.to/benji377/how-to-publish-your-flutter-app-on-f-droid-3ed5)** <br> <sub> 📅 May 14, 2026 | ⏱️ 6 min read</sub>
 - **[OpenMusic - My first Open source project](https://dev.to/benji377/openmusic-my-first-open-source-project-2kha)** <br> <sub> 📅 Mar 22, 2026 | ⏱️ 2 min read</sub>
-- **[Data2Image - Hide Any File Inside a PNG Image](https://dev.to/benji377/data2image-hide-any-file-inside-a-png-image-2ncm)** <br> <sub> 📅 Mar 10, 2026 | ⏱️ 4 min read</sub>
 <!-- BLOG-POST-LIST:END -->
